@@ -203,6 +203,42 @@ html {
   color: #fff;
 }
 
+/* ===== Animations & Glow Effects ===== */
+
+/* Fade-in effect */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hero reveal animation */
+#hero {
+  animation: fadeInUp 1.2s ease forwards;
+}
+
+/* Glow effect on hover */
+.project:hover {
+  box-shadow: 0 0 25px var(--accent);
+}
+
+/* Add a smooth glow to the button */
+.btn:hover {
+  box-shadow: 0 0 20px var(--accent);
+}
+
+/* Add a slight glow to nav hover */
+nav a:hover {
+  text-shadow: 0 0 10px var(--accent);
+}
+
 
 /* Responsive */
 @media (max-width: 768px) {
